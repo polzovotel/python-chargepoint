@@ -257,6 +257,7 @@ class ChargingSession:
 
         if (
             "charging_status" not in json_data
+            or not status
             or "error_message" in status
             or "error" in status
         ):
